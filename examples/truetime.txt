@@ -1,0 +1,3115 @@
+header {
+  gtfs_realtime_version: "2.0"
+  incrementality: FULL_DATASET
+  timestamp: 1770602229
+}
+entity {
+  id: "1"
+  vehicle {
+    trip {
+      trip_id: "-429807271"
+      schedule_relationship: ADDED
+      route_id: "57"
+    }
+    position {
+      latitude: 40.40651
+      longitude: -79.93982
+      bearing: 205.0
+      speed: 4.91744
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6351"
+    }
+  }
+}
+entity {
+  id: "2"
+  vehicle {
+    trip {
+      trip_id: "8724010"
+      schedule_relationship: SCHEDULED
+      route_id: "59"
+    }
+    position {
+      latitude: 40.35165
+      longitude: -79.86453
+      bearing: 260.0
+      speed: 11.176
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6111"
+    }
+  }
+}
+entity {
+  id: "3"
+  vehicle {
+    position {
+      latitude: 40.36622
+      longitude: -80.10404
+      bearing: 285.0
+      speed: 0.0
+    }
+    timestamp: 1770602130
+    vehicle {
+      id: "6232"
+    }
+  }
+}
+entity {
+  id: "4"
+  vehicle {
+    trip {
+      trip_id: "11917010"
+      schedule_relationship: SCHEDULED
+      route_id: "83"
+    }
+    position {
+      latitude: 40.4401
+      longitude: -80.00079
+      bearing: 297.0
+      speed: 1.78816
+    }
+    timestamp: 1770602201
+    vehicle {
+      id: "6352"
+    }
+  }
+}
+entity {
+  id: "5"
+  vehicle {
+    trip {
+      trip_id: "12270010"
+      schedule_relationship: SCHEDULED
+      route_id: "64"
+    }
+    position {
+      latitude: 40.45169
+      longitude: -79.92036
+      bearing: 348.0
+      speed: 5.81152
+    }
+    timestamp: 1770602198
+    vehicle {
+      id: "6632"
+    }
+  }
+}
+entity {
+  id: "6"
+  vehicle {
+    trip {
+      trip_id: "175010"
+      schedule_relationship: SCHEDULED
+      route_id: "64"
+    }
+    position {
+      latitude: 40.449905
+      longitude: -79.929695
+      bearing: 155.0
+      speed: 1.34112
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6115"
+    }
+  }
+}
+entity {
+  id: "7"
+  vehicle {
+    trip {
+      trip_id: "5723010"
+      schedule_relationship: SCHEDULED
+      route_id: "1"
+    }
+    position {
+      latitude: 40.4747
+      longitude: -79.97134
+      bearing: 217.0
+      speed: 0.44704
+    }
+    timestamp: 1770602200
+    vehicle {
+      id: "6510"
+    }
+  }
+}
+entity {
+  id: "8"
+  vehicle {
+    position {
+      latitude: 40.362297
+      longitude: -79.92992
+      bearing: 32.0
+      speed: 0.89408
+    }
+    timestamp: 1770602202
+    vehicle {
+      id: "6356"
+    }
+  }
+}
+entity {
+  id: "9"
+  vehicle {
+    trip {
+      trip_id: "5810010"
+      schedule_relationship: SCHEDULED
+      route_id: "81"
+    }
+    position {
+      latitude: 40.40771
+      longitude: -79.90957
+      bearing: 57.0
+      speed: 6.7056
+    }
+    timestamp: 1770602188
+    vehicle {
+      id: "6348"
+    }
+  }
+}
+entity {
+  id: "10"
+  vehicle {
+    trip {
+      trip_id: "4557010"
+      schedule_relationship: SCHEDULED
+      route_id: "56"
+    }
+    position {
+      latitude: 40.347366
+      longitude: -79.83234
+      bearing: 329.0
+      speed: 0.0
+    }
+    timestamp: 1770602208
+    vehicle {
+      id: "6349"
+    }
+  }
+}
+entity {
+  id: "11"
+  vehicle {
+    position {
+      latitude: 40.36212
+      longitude: -79.92972
+      bearing: 23.0
+      speed: 0.0
+    }
+    timestamp: 1770602192
+    vehicle {
+      id: "6626"
+    }
+  }
+}
+entity {
+  id: "12"
+  vehicle {
+    position {
+      latitude: 40.50103
+      longitude: -80.02273
+      bearing: 307.0
+      speed: 0.0
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "6629"
+    }
+  }
+}
+entity {
+  id: "13"
+  vehicle {
+    position {
+      latitude: 40.476994
+      longitude: -80.00787
+      bearing: 175.0
+      speed: 27.26944
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6628"
+    }
+  }
+}
+entity {
+  id: "14"
+  vehicle {
+    position {
+      latitude: 40.501087
+      longitude: -80.02269
+      bearing: 318.0
+      speed: 0.0
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6507"
+    }
+  }
+}
+entity {
+  id: "15"
+  vehicle {
+    position {
+      latitude: 40.362953
+      longitude: -79.930336
+      bearing: 359.0
+      speed: 0.0
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6240"
+    }
+  }
+}
+entity {
+  id: "16"
+  vehicle {
+    trip {
+      trip_id: "9570010"
+      schedule_relationship: SCHEDULED
+      route_id: "61A"
+    }
+    position {
+      latitude: 40.438652
+      longitude: -79.93388
+      bearing: 324.0
+      speed: 12.07008
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6243"
+    }
+  }
+}
+entity {
+  id: "17"
+  vehicle {
+    trip {
+      trip_id: "12593010"
+      schedule_relationship: SCHEDULED
+      route_id: "28X"
+    }
+    position {
+      latitude: 40.441658
+      longitude: -80.15829
+      bearing: 123.0
+      speed: 25.48128
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6363"
+    }
+  }
+}
+entity {
+  id: "18"
+  vehicle {
+    position {
+      latitude: 40.411034
+      longitude: -79.90644
+      bearing: 252.0
+      speed: 0.0
+    }
+    timestamp: 1770602208
+    vehicle {
+      id: "6242"
+    }
+  }
+}
+entity {
+  id: "19"
+  vehicle {
+    trip {
+      trip_id: "8480010"
+      schedule_relationship: SCHEDULED
+      route_id: "24"
+    }
+    position {
+      latitude: 40.456627
+      longitude: -80.04341
+      bearing: 315.0
+      speed: 11.176
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6520"
+    }
+  }
+}
+entity {
+  id: "20"
+  vehicle {
+    position {
+      latitude: 40.380745
+      longitude: -79.97626
+      bearing: 3.0
+      speed: 0.0
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "6245"
+    }
+  }
+}
+entity {
+  id: "21"
+  vehicle {
+    trip {
+      trip_id: "5749010"
+      schedule_relationship: SCHEDULED
+      route_id: "71B"
+    }
+    position {
+      latitude: 40.43729
+      longitude: -79.96562
+      bearing: 208.0
+      speed: 8.9408
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "6365"
+    }
+  }
+}
+entity {
+  id: "22"
+  vehicle {
+    trip {
+      trip_id: "11292010"
+      schedule_relationship: SCHEDULED
+      route_id: "17"
+    }
+    position {
+      latitude: 40.500137
+      longitude: -80.02812
+      bearing: 131.0
+      speed: 12.07008
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6126"
+    }
+  }
+}
+entity {
+  id: "23"
+  vehicle {
+    trip {
+      trip_id: "7341010"
+      schedule_relationship: SCHEDULED
+      route_id: "83"
+    }
+    position {
+      latitude: 40.428555
+      longitude: -79.97676
+      bearing: 94.0
+      speed: 7.59968
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6247"
+    }
+  }
+}
+entity {
+  id: "24"
+  vehicle {
+    position {
+      latitude: 40.44522
+      longitude: -79.887375
+      bearing: 356.0
+      speed: 16.09344
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6643"
+    }
+  }
+}
+entity {
+  id: "25"
+  vehicle {
+    position {
+      latitude: 40.517548
+      longitude: -80.0369
+      bearing: 277.0
+      speed: 0.0
+    }
+    timestamp: 1770602191
+    vehicle {
+      id: "6004"
+    }
+  }
+}
+entity {
+  id: "26"
+  vehicle {
+    position {
+      latitude: 40.36635
+      longitude: -80.10464
+      bearing: 57.0
+      speed: 0.0
+    }
+    timestamp: 1770602196
+    vehicle {
+      id: "6521"
+    }
+  }
+}
+entity {
+  id: "27"
+  vehicle {
+    trip {
+      trip_id: "9671010"
+      schedule_relationship: SCHEDULED
+      route_id: "61C"
+    }
+    position {
+      latitude: 40.4372
+      longitude: -79.963
+      bearing: 46.0
+      speed: 0.0
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "3521"
+    }
+  }
+}
+entity {
+  id: "28"
+  vehicle {
+    trip {
+      trip_id: "11769010"
+      schedule_relationship: SCHEDULED
+      route_id: "12"
+    }
+    position {
+      latitude: 40.505257
+      longitude: -80.00878
+      bearing: 224.0
+      speed: 6.7056
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "6238"
+    }
+  }
+}
+entity {
+  id: "29"
+  vehicle {
+    trip {
+      trip_id: "2254010"
+      schedule_relationship: SCHEDULED
+      route_id: "71C"
+    }
+    position {
+      latitude: 40.456066
+      longitude: -79.9381
+      bearing: 248.0
+      speed: 0.0
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "6359"
+    }
+  }
+}
+entity {
+  id: "30"
+  vehicle {
+    position {
+      latitude: 40.41383
+      longitude: -79.853165
+      bearing: 60.0
+      speed: 0.0
+    }
+    timestamp: 1770602187
+    vehicle {
+      id: "6117"
+    }
+  }
+}
+entity {
+  id: "31"
+  vehicle {
+    position {
+      latitude: 40.36223
+      longitude: -79.92988
+      bearing: 30.0
+      speed: 0.0
+    }
+    timestamp: 1770602196
+    vehicle {
+      id: "6633"
+    }
+  }
+}
+entity {
+  id: "32"
+  vehicle {
+    position {
+      latitude: 40.36641
+      longitude: -80.10442
+      bearing: 56.0
+      speed: 0.0
+    }
+    timestamp: 1770602205
+    vehicle {
+      id: "6515"
+    }
+  }
+}
+entity {
+  id: "33"
+  vehicle {
+    position {
+      latitude: 40.44153
+      longitude: -80.00359
+      bearing: 278.0
+      speed: 0.0
+    }
+    timestamp: 1770602201
+    vehicle {
+      id: "6636"
+    }
+  }
+}
+entity {
+  id: "34"
+  vehicle {
+    trip {
+      trip_id: "2779010"
+      schedule_relationship: SCHEDULED
+      route_id: "Y46"
+    }
+    position {
+      latitude: 40.386944
+      longitude: -79.99641
+      bearing: 140.0
+      speed: 13.85824
+    }
+    timestamp: 1770602209
+    vehicle {
+      id: "6119"
+    }
+  }
+}
+entity {
+  id: "35"
+  vehicle {
+    position {
+      latitude: 40.405582
+      longitude: -80.09071
+      bearing: 126.0
+      speed: 0.0
+    }
+    timestamp: 1770602185
+    vehicle {
+      id: "6514"
+    }
+  }
+}
+entity {
+  id: "36"
+  vehicle {
+    position {
+      latitude: 40.361423
+      longitude: -79.92903
+      bearing: 13.0
+      speed: 4.4704
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6239"
+    }
+  }
+}
+entity {
+  id: "37"
+  vehicle {
+    position {
+      latitude: 40.4056
+      longitude: -80.0907
+      bearing: 129.0
+      speed: 0.0
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "6516"
+    }
+  }
+}
+entity {
+  id: "38"
+  vehicle {
+    trip {
+      trip_id: "4080010"
+      schedule_relationship: SCHEDULED
+      route_id: "48"
+    }
+    position {
+      latitude: 40.43498
+      longitude: -80.00198
+      bearing: 27.0
+      speed: 10.72896
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6519"
+    }
+  }
+}
+entity {
+  id: "39"
+  vehicle {
+    trip {
+      trip_id: "8751010"
+      schedule_relationship: SCHEDULED
+      route_id: "P1"
+    }
+    position {
+      latitude: 40.41767
+      longitude: -79.88444
+      bearing: 129.0
+      speed: 18.32864
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "3408"
+    }
+  }
+}
+entity {
+  id: "40"
+  vehicle {
+    position {
+      latitude: 40.456196
+      longitude: -79.91071
+      bearing: 270.0
+      speed: 0.0
+    }
+    timestamp: 1770602190
+    vehicle {
+      id: "6639"
+    }
+  }
+}
+entity {
+  id: "41"
+  vehicle {
+    trip {
+      trip_id: "14071010"
+      schedule_relationship: SCHEDULED
+      route_id: "88"
+    }
+    position {
+      latitude: 40.459934
+      longitude: -79.92111
+      bearing: 130.0
+      speed: 0.0
+    }
+    timestamp: 1770602198
+    vehicle {
+      id: "6650"
+    }
+  }
+}
+entity {
+  id: "42"
+  vehicle {
+    position {
+      latitude: 40.487553
+      longitude: -79.87983
+      bearing: 84.0
+      speed: 11.62304
+    }
+    timestamp: 1770602212
+    vehicle {
+      id: "6652"
+    }
+  }
+}
+entity {
+  id: "43"
+  vehicle {
+    position {
+      latitude: 40.50088
+      longitude: -80.022484
+      bearing: 316.0
+      speed: 0.0
+    }
+    timestamp: 1770602193
+    vehicle {
+      id: "6410"
+    }
+  }
+}
+entity {
+  id: "44"
+  vehicle {
+    trip {
+      trip_id: "4643010"
+      schedule_relationship: SCHEDULED
+      route_id: "67"
+    }
+    position {
+      latitude: 40.43097
+      longitude: -79.80471
+      bearing: 65.0
+      speed: 13.4112
+    }
+    timestamp: 1770602194
+    vehicle {
+      id: "6651"
+    }
+  }
+}
+entity {
+  id: "45"
+  vehicle {
+    position {
+      latitude: 40.4358
+      longitude: -79.99697
+      bearing: 117.0
+      speed: 4.02336
+    }
+    timestamp: 1770602196
+    vehicle {
+      id: "6654"
+    }
+  }
+}
+entity {
+  id: "46"
+  vehicle {
+    trip {
+      trip_id: "10946010"
+      schedule_relationship: SCHEDULED
+      route_id: "6"
+    }
+    position {
+      latitude: 40.467236
+      longitude: -79.994545
+      bearing: 324.0
+      speed: 4.02336
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6411"
+    }
+  }
+}
+entity {
+  id: "47"
+  vehicle {
+    trip {
+      trip_id: "12147010"
+      schedule_relationship: SCHEDULED
+      route_id: "61C"
+    }
+    position {
+      latitude: 40.42285
+      longitude: -79.92876
+      bearing: 13.0
+      speed: 6.7056
+    }
+    timestamp: 1770602200
+    vehicle {
+      id: "3540"
+    }
+  }
+}
+entity {
+  id: "48"
+  vehicle {
+    trip {
+      trip_id: "9757010"
+      schedule_relationship: SCHEDULED
+      route_id: "57"
+    }
+    position {
+      latitude: 40.406162
+      longitude: -79.9328
+      bearing: 255.0
+      speed: 0.0
+    }
+    timestamp: 1770602186
+    vehicle {
+      id: "6250"
+    }
+  }
+}
+entity {
+  id: "49"
+  vehicle {
+    position {
+      latitude: 40.36215
+      longitude: -79.93051
+      bearing: 120.0
+      speed: 0.0
+    }
+    timestamp: 1770602198
+    vehicle {
+      id: "3537"
+    }
+  }
+}
+entity {
+  id: "50"
+  vehicle {
+    trip {
+      trip_id: "9095010"
+      schedule_relationship: SCHEDULED
+      route_id: "61B"
+    }
+    position {
+      latitude: 40.44049
+      longitude: -79.99507
+      bearing: 113.0
+      speed: 0.0
+    }
+    timestamp: 1770602170
+    vehicle {
+      id: "3535"
+    }
+  }
+}
+entity {
+  id: "51"
+  vehicle {
+    position {
+      latitude: 40.44542
+      longitude: -79.887474
+      bearing: 355.0
+      speed: 0.0
+    }
+    timestamp: 1770602186
+    vehicle {
+      id: "3414"
+    }
+  }
+}
+entity {
+  id: "52"
+  vehicle {
+    trip {
+      trip_id: "12058010"
+      schedule_relationship: SCHEDULED
+      route_id: "61C"
+    }
+    position {
+      latitude: 40.35231
+      longitude: -79.86064
+      bearing: 259.0
+      speed: 0.0
+    }
+    timestamp: 1770602190
+    vehicle {
+      id: "3532"
+    }
+  }
+}
+entity {
+  id: "53"
+  vehicle {
+    trip {
+      trip_id: "6363010"
+      schedule_relationship: SCHEDULED
+      route_id: "P1"
+    }
+    position {
+      latitude: 40.459003
+      longitude: -79.954666
+      bearing: 327.0
+      speed: 21.45792
+    }
+    timestamp: 1770602200
+    vehicle {
+      id: "3411"
+    }
+  }
+}
+entity {
+  id: "54"
+  vehicle {
+    trip {
+      trip_id: "7233010"
+      schedule_relationship: SCHEDULED
+      route_id: "86"
+    }
+    position {
+      latitude: 40.44352
+      longitude: -79.99574
+      bearing: 80.0
+      speed: 4.91744
+    }
+    timestamp: 1770602209
+    vehicle {
+      id: "3410"
+    }
+  }
+}
+entity {
+  id: "55"
+  vehicle {
+    trip {
+      trip_id: "5846010"
+      schedule_relationship: SCHEDULED
+      route_id: "55"
+    }
+    position {
+      latitude: 40.34677
+      longitude: -79.880585
+      bearing: 49.0
+      speed: 5.81152
+    }
+    timestamp: 1770602194
+    vehicle {
+      id: "6249"
+    }
+  }
+}
+entity {
+  id: "56"
+  vehicle {
+    position {
+      latitude: 40.501045
+      longitude: -80.02277
+      bearing: 344.0
+      speed: 0.0
+    }
+    timestamp: 1770602187
+    vehicle {
+      id: "6403"
+    }
+  }
+}
+entity {
+  id: "57"
+  vehicle {
+    trip {
+      trip_id: "7029010"
+      schedule_relationship: SCHEDULED
+      route_id: "21"
+    }
+    position {
+      latitude: 40.534622
+      longitude: -80.20218
+      bearing: 24.0
+      speed: 8.9408
+    }
+    timestamp: 1770602182
+    vehicle {
+      id: "6523"
+    }
+  }
+}
+entity {
+  id: "58"
+  vehicle {
+    trip {
+      trip_id: "11669010"
+      schedule_relationship: SCHEDULED
+      route_id: "75"
+    }
+    position {
+      latitude: 40.46366
+      longitude: -79.91777
+      bearing: 235.0
+      speed: 13.4112
+    }
+    timestamp: 1770602195
+    vehicle {
+      id: "6644"
+    }
+  }
+}
+entity {
+  id: "59"
+  vehicle {
+    position {
+      latitude: 40.430367
+      longitude: -79.97638
+      bearing: 269.0
+      speed: 0.0
+    }
+    timestamp: 1770602185
+    vehicle {
+      id: "6526"
+    }
+  }
+}
+entity {
+  id: "60"
+  vehicle {
+    position {
+      latitude: 40.36253
+      longitude: -79.929115
+      bearing: 112.0
+      speed: 0.0
+    }
+    timestamp: 1770602184
+    vehicle {
+      id: "6525"
+    }
+  }
+}
+entity {
+  id: "61"
+  vehicle {
+    position {
+      latitude: 40.424385
+      longitude: -79.96219
+      bearing: 222.0
+      speed: 0.0
+    }
+    timestamp: 1770602199
+    vehicle {
+      id: "6649"
+    }
+  }
+}
+entity {
+  id: "62"
+  vehicle {
+    position {
+      latitude: 40.36201
+      longitude: -79.9298
+      bearing: 29.0
+      speed: 0.0
+    }
+    timestamp: 1770602199
+    vehicle {
+      id: "6528"
+    }
+  }
+}
+entity {
+  id: "63"
+  vehicle {
+    trip {
+      trip_id: "873010"
+      schedule_relationship: SCHEDULED
+      route_id: "16"
+    }
+    position {
+      latitude: 40.4771
+      longitude: -80.03171
+      bearing: 12.0
+      speed: 1.34112
+    }
+    timestamp: 1770602200
+    vehicle {
+      id: "6406"
+    }
+  }
+}
+entity {
+  id: "64"
+  vehicle {
+    position {
+      latitude: 40.49625
+      longitude: -80.25886
+      bearing: 2.0
+      speed: 0.0
+    }
+    timestamp: 1770602199
+    vehicle {
+      id: "6648"
+    }
+  }
+}
+entity {
+  id: "65"
+  vehicle {
+    position {
+      latitude: 40.36229
+      longitude: -79.9299
+      bearing: 29.0
+      speed: 0.0
+    }
+    timestamp: 1770602201
+    vehicle {
+      id: "6527"
+    }
+  }
+}
+entity {
+  id: "66"
+  vehicle {
+    position {
+      latitude: 40.366306
+      longitude: -80.104614
+      bearing: 58.0
+      speed: 0.0
+    }
+    timestamp: 1770602194
+    vehicle {
+      id: "6804"
+    }
+  }
+}
+entity {
+  id: "67"
+  vehicle {
+    position {
+      latitude: 40.44619
+      longitude: -79.98869
+      bearing: 101.0
+      speed: 0.0
+    }
+    timestamp: 1770602212
+    vehicle {
+      id: "6142"
+    }
+  }
+}
+entity {
+  id: "68"
+  vehicle {
+    position {
+      latitude: 40.450615
+      longitude: -79.98145
+      bearing: 58.0
+      speed: 21.904959
+    }
+    timestamp: 1770602209
+    vehicle {
+      id: "6023"
+    }
+  }
+}
+entity {
+  id: "69"
+  vehicle {
+    trip {
+      trip_id: "2052010"
+      schedule_relationship: SCHEDULED
+      route_id: "86"
+    }
+    position {
+      latitude: 40.452564
+      longitude: -79.88522
+      bearing: 332.0
+      speed: 6.7056
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6143"
+    }
+  }
+}
+entity {
+  id: "70"
+  vehicle {
+    trip {
+      trip_id: "403010"
+      schedule_relationship: SCHEDULED
+      route_id: "28X"
+    }
+    position {
+      latitude: 40.44766
+      longitude: -79.93934
+      bearing: 84.0
+      speed: 11.62304
+    }
+    timestamp: 1770602203
+    vehicle {
+      id: "6267"
+    }
+  }
+}
+entity {
+  id: "71"
+  vehicle {
+    trip {
+      trip_id: "724010"
+      schedule_relationship: SCHEDULED
+      route_id: "71B"
+    }
+    position {
+      latitude: 40.4655
+      longitude: -79.92296
+      bearing: 19.0
+      speed: 8.04672
+    }
+    timestamp: 1770602203
+    vehicle {
+      id: "6146"
+    }
+  }
+}
+entity {
+  id: "72"
+  vehicle {
+    trip {
+      trip_id: "4913010"
+      schedule_relationship: SCHEDULED
+      route_id: "P68"
+    }
+    position {
+      latitude: 40.407513
+      longitude: -79.82342
+      bearing: 266.0
+      speed: 8.04672
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "6542"
+    }
+  }
+}
+entity {
+  id: "73"
+  vehicle {
+    trip {
+      trip_id: "2687010"
+      schedule_relationship: SCHEDULED
+      route_id: "8"
+    }
+    position {
+      latitude: 40.450855
+      longitude: -80.00098
+      bearing: 256.0
+      speed: 3.1292799
+    }
+    timestamp: 1770602190
+    vehicle {
+      id: "6269"
+    }
+  }
+}
+entity {
+  id: "74"
+  vehicle {
+    position {
+      latitude: 40.45002
+      longitude: -79.891754
+      bearing: 303.0
+      speed: 0.0
+    }
+    timestamp: 1770602208
+    vehicle {
+      id: "6147"
+    }
+  }
+}
+entity {
+  id: "75"
+  vehicle {
+    position {
+      latitude: 40.500973
+      longitude: -80.022575
+      bearing: 316.0
+      speed: 0.0
+    }
+    timestamp: 1770602202
+    vehicle {
+      id: "6301"
+    }
+  }
+}
+entity {
+  id: "76"
+  vehicle {
+    position {
+      latitude: 40.36627
+      longitude: -80.10479
+      bearing: 58.0
+      speed: 0.0
+    }
+    timestamp: 1770602212
+    vehicle {
+      id: "6260"
+    }
+  }
+}
+entity {
+  id: "77"
+  vehicle {
+    trip {
+      trip_id: "13893010"
+      schedule_relationship: SCHEDULED
+      route_id: "16"
+    }
+    position {
+      latitude: 40.455353
+      longitude: -80.0069
+      bearing: 75.0
+      speed: 0.0
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "6819"
+    }
+  }
+}
+entity {
+  id: "78"
+  vehicle {
+    trip {
+      trip_id: "3201010"
+      schedule_relationship: SCHEDULED
+      route_id: "61A"
+    }
+    position {
+      latitude: 40.43735
+      longitude: -79.96278
+      bearing: 44.0
+      speed: 0.0
+    }
+    timestamp: 1770602200
+    vehicle {
+      id: "3545"
+    }
+  }
+}
+entity {
+  id: "79"
+  vehicle {
+    trip {
+      trip_id: "4812010"
+      schedule_relationship: SCHEDULED
+      route_id: "28X"
+    }
+    position {
+      latitude: 40.449173
+      longitude: -80.167305
+      bearing: 331.0
+      speed: 15.19936
+    }
+    timestamp: 1770602182
+    vehicle {
+      id: "3422"
+    }
+  }
+}
+entity {
+  id: "80"
+  vehicle {
+    position {
+      latitude: 40.36202
+      longitude: -79.930305
+      bearing: 124.0
+      speed: 0.0
+    }
+    timestamp: 1770602195
+    vehicle {
+      id: "3543"
+    }
+  }
+}
+entity {
+  id: "81"
+  vehicle {
+    trip {
+      trip_id: "5807010"
+      schedule_relationship: SCHEDULED
+      route_id: "24"
+    }
+    position {
+      latitude: 40.451725
+      longitude: -80.157295
+      bearing: 151.0
+      speed: 2.68224
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6810"
+    }
+  }
+}
+entity {
+  id: "82"
+  vehicle {
+    position {
+      latitude: 40.36325
+      longitude: -79.93082
+      bearing: 24.0
+      speed: 0.0
+    }
+    timestamp: 1770602204
+    vehicle {
+      id: "6535"
+    }
+  }
+}
+entity {
+  id: "83"
+  vehicle {
+    position {
+      latitude: 40.362198
+      longitude: -79.92968
+      bearing: 24.0
+      speed: 0.0
+    }
+    timestamp: 1770602212
+    vehicle {
+      id: "6534"
+    }
+  }
+}
+entity {
+  id: "84"
+  vehicle {
+    trip {
+      trip_id: "10264010"
+      schedule_relationship: SCHEDULED
+      route_id: "17"
+    }
+    position {
+      latitude: 40.455547
+      longitude: -80.00644
+      bearing: 255.0
+      speed: 0.0
+    }
+    timestamp: 1770602195
+    vehicle {
+      id: "6812"
+    }
+  }
+}
+entity {
+  id: "85"
+  vehicle {
+    trip {
+      trip_id: "6433010"
+      schedule_relationship: SCHEDULED
+      route_id: "41"
+    }
+    position {
+      latitude: 40.374123
+      longitude: -80.09204
+      bearing: 321.0
+      speed: 10.2819195
+    }
+    timestamp: 1770602193
+    vehicle {
+      id: "6019"
+    }
+  }
+}
+entity {
+  id: "86"
+  vehicle {
+    trip {
+      trip_id: "5700010"
+      schedule_relationship: SCHEDULED
+      route_id: "91"
+    }
+    position {
+      latitude: 40.48726
+      longitude: -79.94043
+      bearing: 244.0
+      speed: 12.07008
+    }
+    timestamp: 1770602208
+    vehicle {
+      id: "6811"
+    }
+  }
+}
+entity {
+  id: "87"
+  vehicle {
+    trip {
+      trip_id: "13547010"
+      schedule_relationship: SCHEDULED
+      route_id: "55"
+    }
+    position {
+      latitude: 40.323814
+      longitude: -79.926865
+      bearing: 350.0
+      speed: 9.38784
+    }
+    timestamp: 1770602186
+    vehicle {
+      id: "6430"
+    }
+  }
+}
+entity {
+  id: "88"
+  vehicle {
+    position {
+      latitude: 40.362915
+      longitude: -79.9312
+      bearing: 359.0
+      speed: 0.0
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6033"
+    }
+  }
+}
+entity {
+  id: "89"
+  vehicle {
+    trip {
+      trip_id: "6967010"
+      schedule_relationship: SCHEDULED
+      route_id: "82"
+    }
+    position {
+      latitude: 40.460896
+      longitude: -79.923325
+      bearing: 115.0
+      speed: 3.1292799
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6157"
+    }
+  }
+}
+entity {
+  id: "90"
+  vehicle {
+    position {
+      latitude: 40.3629
+      longitude: -79.93035
+      bearing: 359.0
+      speed: 0.0
+    }
+    timestamp: 1770602185
+    vehicle {
+      id: "6431"
+    }
+  }
+}
+entity {
+  id: "91"
+  vehicle {
+    position {
+      latitude: 40.362137
+      longitude: -79.93071
+      bearing: 132.0
+      speed: 0.0
+    }
+    timestamp: 1770602196
+    vehicle {
+      id: "6035"
+    }
+  }
+}
+entity {
+  id: "92"
+  vehicle {
+    trip {
+      trip_id: "3293010"
+      schedule_relationship: SCHEDULED
+      route_id: "77"
+    }
+    position {
+      latitude: 40.442738
+      longitude: -79.99658
+      bearing: 295.0
+      speed: 0.0
+    }
+    timestamp: 1770602191
+    vehicle {
+      id: "6830"
+    }
+  }
+}
+entity {
+  id: "93"
+  vehicle {
+    position {
+      latitude: 40.457066
+      longitude: -79.91362
+      bearing: 115.0
+      speed: 0.0
+    }
+    timestamp: 1770602189
+    vehicle {
+      id: "6555"
+    }
+  }
+}
+entity {
+  id: "94"
+  vehicle {
+    trip {
+      trip_id: "1826010"
+      schedule_relationship: SCHEDULED
+      route_id: "71A"
+    }
+    position {
+      latitude: 40.45145
+      longitude: -79.951744
+      bearing: 333.0
+      speed: 5.81152
+    }
+    timestamp: 1770602205
+    vehicle {
+      id: "6151"
+    }
+  }
+}
+entity {
+  id: "95"
+  vehicle {
+    trip {
+      trip_id: "7726010"
+      schedule_relationship: SCHEDULED
+      route_id: "79"
+    }
+    position {
+      latitude: 40.454216
+      longitude: -79.86798
+      bearing: 271.0
+      speed: 4.91744
+    }
+    timestamp: 1770602203
+    vehicle {
+      id: "6829"
+    }
+  }
+}
+entity {
+  id: "96"
+  vehicle {
+    trip {
+      trip_id: "1048010"
+      schedule_relationship: SCHEDULED
+      route_id: "28X"
+    }
+    position {
+      latitude: 40.439568
+      longitude: -79.96149
+      bearing: 225.0
+      speed: 6.7056
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6821"
+    }
+  }
+}
+entity {
+  id: "97"
+  vehicle {
+    trip {
+      trip_id: "5946010"
+      schedule_relationship: SCHEDULED
+      route_id: "54"
+    }
+    position {
+      latitude: 40.437073
+      longitude: -79.97072
+      bearing: 293.0
+      speed: 12.517119
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "6304"
+    }
+  }
+}
+entity {
+  id: "98"
+  vehicle {
+    trip {
+      trip_id: "2260010"
+      schedule_relationship: SCHEDULED
+      route_id: "14"
+    }
+    position {
+      latitude: 40.46257
+      longitude: -80.03116
+      bearing: 329.0
+      speed: 10.72896
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6820"
+    }
+  }
+}
+entity {
+  id: "99"
+  vehicle {
+    position {
+      latitude: 40.366608
+      longitude: -80.10407
+      bearing: 59.0
+      speed: 0.0
+    }
+    timestamp: 1770602205
+    vehicle {
+      id: "6424"
+    }
+  }
+}
+entity {
+  id: "100"
+  vehicle {
+    position {
+      latitude: 40.457108
+      longitude: -79.91359
+      bearing: 116.0
+      speed: 0.0
+    }
+    timestamp: 1770602209
+    vehicle {
+      id: "6149"
+    }
+  }
+}
+entity {
+  id: "101"
+  vehicle {
+    trip {
+      trip_id: "13564010"
+      schedule_relationship: SCHEDULED
+      route_id: "75"
+    }
+    position {
+      latitude: 40.49085
+      longitude: -79.90786
+      bearing: 130.0
+      speed: 11.62304
+    }
+    timestamp: 1770602198
+    vehicle {
+      id: "6548"
+    }
+  }
+}
+entity {
+  id: "102"
+  vehicle {
+    position {
+      latitude: 40.36651
+      longitude: -80.10317
+      bearing: 281.0
+      speed: 0.0
+    }
+    timestamp: 1770602202
+    vehicle {
+      id: "6427"
+    }
+  }
+}
+entity {
+  id: "103"
+  vehicle {
+    trip {
+      trip_id: "9813010"
+      schedule_relationship: SCHEDULED
+      route_id: "82"
+    }
+    position {
+      latitude: 40.47329
+      longitude: -79.888176
+      bearing: 234.0
+      speed: 0.0
+    }
+    timestamp: 1770602199
+    vehicle {
+      id: "6822"
+    }
+  }
+}
+entity {
+  id: "104"
+  vehicle {
+    trip {
+      trip_id: "3166010"
+      schedule_relationship: SCHEDULED
+      route_id: "13"
+    }
+    position {
+      latitude: 40.442486
+      longitude: -79.999954
+      bearing: 163.0
+      speed: 0.0
+    }
+    timestamp: 1770602193
+    vehicle {
+      id: "6704"
+    }
+  }
+}
+entity {
+  id: "105"
+  vehicle {
+    trip {
+      trip_id: "4545010"
+      schedule_relationship: SCHEDULED
+      route_id: "51"
+    }
+    position {
+      latitude: 40.428677
+      longitude: -79.989
+      bearing: 174.0
+      speed: 9.83488
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "6429"
+    }
+  }
+}
+entity {
+  id: "106"
+  vehicle {
+    trip {
+      trip_id: "1428010"
+      schedule_relationship: SCHEDULED
+      route_id: "8"
+    }
+    position {
+      latitude: 40.51744
+      longitude: -80.036865
+      bearing: 293.0
+      speed: 6.7056
+    }
+    timestamp: 1770602209
+    vehicle {
+      id: "6308"
+    }
+  }
+}
+entity {
+  id: "107"
+  vehicle {
+    trip {
+      trip_id: "1584010"
+      schedule_relationship: SCHEDULED
+      route_id: "88"
+    }
+    position {
+      latitude: 40.451435
+      longitude: -79.982025
+      bearing: 227.0
+      speed: 10.72896
+    }
+    timestamp: 1770602208
+    vehicle {
+      id: "6825"
+    }
+  }
+}
+entity {
+  id: "108"
+  vehicle {
+    position {
+      latitude: 40.445786
+      longitude: -79.98957
+      bearing: 227.0
+      speed: 0.0
+    }
+    timestamp: 1770602183
+    vehicle {
+      id: "6706"
+    }
+  }
+}
+entity {
+  id: "109"
+  vehicle {
+    position {
+      latitude: 40.446354
+      longitude: -79.988785
+      bearing: 223.0
+      speed: 0.0
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "6309"
+    }
+  }
+}
+entity {
+  id: "110"
+  vehicle {
+    position {
+      latitude: 40.362103
+      longitude: -79.93059
+      bearing: 127.0
+      speed: 0.0
+    }
+    timestamp: 1770602198
+    vehicle {
+      id: "6441"
+    }
+  }
+}
+entity {
+  id: "111"
+  vehicle {
+    position {
+      latitude: 40.443283
+      longitude: -80.066986
+      bearing: 65.0
+      speed: 6.7056
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "6322"
+    }
+  }
+}
+entity {
+  id: "112"
+  vehicle {
+    position {
+      latitude: 40.36175
+      longitude: -79.93118
+      bearing: 297.0
+      speed: 0.0
+    }
+    timestamp: 1770602184
+    vehicle {
+      id: "6443"
+    }
+  }
+}
+entity {
+  id: "113"
+  vehicle {
+    position {
+      latitude: 40.457043
+      longitude: -79.91366
+      bearing: 118.0
+      speed: 0.0
+    }
+    timestamp: 1770602205
+    vehicle {
+      id: "3211"
+    }
+  }
+}
+entity {
+  id: "114"
+  vehicle {
+    trip {
+      trip_id: "7740010"
+      schedule_relationship: SCHEDULED
+      route_id: "77"
+    }
+    position {
+      latitude: 40.458015
+      longitude: -79.898994
+      bearing: 106.0
+      speed: 8.49376
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6160"
+    }
+  }
+}
+entity {
+  id: "115"
+  vehicle {
+    position {
+      latitude: 40.366783
+      longitude: -80.102486
+      bearing: 194.0
+      speed: 0.0
+    }
+    timestamp: 1770602189
+    vehicle {
+      id: "6719"
+    }
+  }
+}
+entity {
+  id: "116"
+  vehicle {
+    trip {
+      trip_id: "172010"
+      schedule_relationship: SCHEDULED
+      route_id: "21"
+    }
+    position {
+      latitude: 40.49874
+      longitude: -80.09386
+      bearing: 298.0
+      speed: 18.32864
+    }
+    timestamp: 1770602188
+    vehicle {
+      id: "6718"
+    }
+  }
+}
+entity {
+  id: "117"
+  vehicle {
+    position {
+      latitude: 40.362495
+      longitude: -79.92901
+      bearing: 190.0
+      speed: 0.0
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "6039"
+    }
+  }
+}
+entity {
+  id: "118"
+  vehicle {
+    trip {
+      trip_id: "10383010"
+      schedule_relationship: SCHEDULED
+      route_id: "1"
+    }
+    position {
+      latitude: 40.588562
+      longitude: -79.77546
+      bearing: 218.0
+      speed: 14.30528
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "1707"
+    }
+  }
+}
+entity {
+  id: "119"
+  vehicle {
+    trip {
+      trip_id: "10407010"
+      schedule_relationship: SCHEDULED
+      route_id: "12"
+    }
+    position {
+      latitude: 40.447666
+      longitude: -80.00197
+      bearing: 344.0
+      speed: 7.15264
+    }
+    timestamp: 1770602202
+    vehicle {
+      id: "6317"
+    }
+  }
+}
+entity {
+  id: "120"
+  vehicle {
+    trip {
+      trip_id: "11273010"
+      schedule_relationship: SCHEDULED
+      route_id: "1"
+    }
+    position {
+      latitude: 40.5568
+      longitude: -79.77137
+      bearing: 353.0
+      speed: 17.8816
+    }
+    timestamp: 1770602200
+    vehicle {
+      id: "1706"
+    }
+  }
+}
+entity {
+  id: "121"
+  vehicle {
+    position {
+      latitude: 40.500862
+      longitude: -80.02248
+      bearing: 318.0
+      speed: 0.0
+    }
+    timestamp: 1770602194
+    vehicle {
+      id: "1705"
+    }
+  }
+}
+entity {
+  id: "122"
+  vehicle {
+    position {
+      latitude: 40.44184
+      longitude: -80.068886
+      bearing: 304.0
+      speed: 3.1292799
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6714"
+    }
+  }
+}
+entity {
+  id: "123"
+  vehicle {
+    position {
+      latitude: 40.41454
+      longitude: -79.85335
+      bearing: 26.0
+      speed: 0.0
+    }
+    timestamp: 1770602196
+    vehicle {
+      id: "6439"
+    }
+  }
+}
+entity {
+  id: "124"
+  vehicle {
+    trip {
+      trip_id: "40010"
+      schedule_relationship: SCHEDULED
+      route_id: "40"
+    }
+    position {
+      latitude: 40.43923
+      longitude: -80.0273
+      bearing: 11.0
+      speed: 2.2352
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "1703"
+    }
+  }
+}
+entity {
+  id: "125"
+  vehicle {
+    position {
+      latitude: 40.36623
+      longitude: -80.10477
+      bearing: 57.0
+      speed: 0.0
+    }
+    timestamp: 1770602200
+    vehicle {
+      id: "6717"
+    }
+  }
+}
+entity {
+  id: "126"
+  vehicle {
+    trip {
+      trip_id: "13746010"
+      schedule_relationship: SCHEDULED
+      route_id: "16"
+    }
+    position {
+      latitude: 40.503883
+      longitude: -80.07481
+      bearing: 272.0
+      speed: 0.0
+    }
+    timestamp: 1770602189
+    vehicle {
+      id: "1702"
+    }
+  }
+}
+entity {
+  id: "127"
+  vehicle {
+    trip {
+      trip_id: "5137010"
+      schedule_relationship: SCHEDULED
+      route_id: "67"
+    }
+    position {
+      latitude: 40.43879
+      longitude: -79.83148
+      bearing: 301.0
+      speed: 12.07008
+    }
+    timestamp: 1770602203
+    vehicle {
+      id: "6452"
+    }
+  }
+}
+entity {
+  id: "128"
+  vehicle {
+    trip {
+      trip_id: "1067010"
+      schedule_relationship: SCHEDULED
+      route_id: "81"
+    }
+    position {
+      latitude: 40.440666
+      longitude: -79.98966
+      bearing: 178.0
+      speed: 0.89408
+    }
+    timestamp: 1770602187
+    vehicle {
+      id: "6331"
+    }
+  }
+}
+entity {
+  id: "129"
+  vehicle {
+    trip {
+      trip_id: "5051010"
+      schedule_relationship: SCHEDULED
+      route_id: "61D"
+    }
+    position {
+      latitude: 40.44611
+      longitude: -79.95172
+      bearing: 344.0
+      speed: 4.02336
+    }
+    timestamp: 1770602183
+    vehicle {
+      id: "6333"
+    }
+  }
+}
+entity {
+  id: "130"
+  vehicle {
+    trip {
+      trip_id: "1966010"
+      schedule_relationship: SCHEDULED
+      route_id: "69"
+    }
+    position {
+      latitude: 40.397903
+      longitude: -79.79188
+      bearing: 342.0
+      speed: 13.4112
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "6453"
+    }
+  }
+}
+entity {
+  id: "131"
+  vehicle {
+    position {
+      latitude: 40.365192
+      longitude: -80.10497
+      bearing: 234.0
+      speed: 5.36448
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6610"
+    }
+  }
+}
+entity {
+  id: "132"
+  vehicle {
+    trip {
+      trip_id: "12129010"
+      schedule_relationship: SCHEDULED
+      route_id: "71D"
+    }
+    position {
+      latitude: 40.451305
+      longitude: -79.92552
+      bearing: 61.0
+      speed: 3.1292799
+    }
+    timestamp: 1770602208
+    vehicle {
+      id: "6730"
+    }
+  }
+}
+entity {
+  id: "133"
+  vehicle {
+    position {
+      latitude: 40.36223
+      longitude: -79.929825
+      bearing: 45.0
+      speed: 0.0
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6334"
+    }
+  }
+}
+entity {
+  id: "134"
+  vehicle {
+    position {
+      latitude: 40.366524
+      longitude: -80.10419
+      bearing: 60.0
+      speed: 0.0
+    }
+    timestamp: 1770602205
+    vehicle {
+      id: "6609"
+    }
+  }
+}
+entity {
+  id: "135"
+  vehicle {
+    trip {
+      trip_id: "10459010"
+      schedule_relationship: SCHEDULED
+      route_id: "54"
+    }
+    position {
+      latitude: 40.453876
+      longitude: -79.998566
+      bearing: 76.0
+      speed: 6.7056
+    }
+    timestamp: 1770602189
+    vehicle {
+      id: "6608"
+    }
+  }
+}
+entity {
+  id: "136"
+  vehicle {
+    position {
+      latitude: 40.475124
+      longitude: -79.924675
+      bearing: 198.0
+      speed: 4.91744
+    }
+    timestamp: 1770602205
+    vehicle {
+      id: "6729"
+    }
+  }
+}
+entity {
+  id: "137"
+  vehicle {
+    position {
+      latitude: 40.586662
+      longitude: -80.03089
+      bearing: 281.0
+      speed: 0.0
+    }
+    timestamp: 1770602204
+    vehicle {
+      id: "6601"
+    }
+  }
+}
+entity {
+  id: "138"
+  vehicle {
+    trip {
+      trip_id: "8667010"
+      schedule_relationship: SCHEDULED
+      route_id: "G2"
+    }
+    position {
+      latitude: 40.440163
+      longitude: -79.9987
+      bearing: 295.0
+      speed: 5.81152
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6326"
+    }
+  }
+}
+entity {
+  id: "139"
+  vehicle {
+    position {
+      latitude: 40.366425
+      longitude: -80.103584
+      bearing: 283.0
+      speed: 0.0
+    }
+    timestamp: 1770601662
+    vehicle {
+      id: "1719"
+    }
+  }
+}
+entity {
+  id: "140"
+  vehicle {
+    trip {
+      trip_id: "4514010"
+      schedule_relationship: SCHEDULED
+      route_id: "1"
+    }
+    position {
+      latitude: 40.44429
+      longitude: -80.000694
+      bearing: 342.0
+      speed: 0.0
+    }
+    timestamp: 1770602204
+    vehicle {
+      id: "6603"
+    }
+  }
+}
+entity {
+  id: "141"
+  vehicle {
+    trip {
+      trip_id: "11452010"
+      schedule_relationship: SCHEDULED
+      route_id: "54"
+    }
+    position {
+      latitude: 40.4435
+      longitude: -79.95244
+      bearing: 73.0
+      speed: 0.0
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "1718"
+    }
+  }
+}
+entity {
+  id: "142"
+  vehicle {
+    position {
+      latitude: 40.36183
+      longitude: -79.930145
+      bearing: 33.0
+      speed: 0.0
+    }
+    timestamp: 1770602212
+    vehicle {
+      id: "6328"
+    }
+  }
+}
+entity {
+  id: "143"
+  vehicle {
+    trip {
+      trip_id: "11808010"
+      schedule_relationship: SCHEDULED
+      route_id: "44"
+    }
+    position {
+      latitude: 40.414196
+      longitude: -79.98784
+      bearing: 357.0
+      speed: 0.0
+    }
+    timestamp: 1770602203
+    vehicle {
+      id: "1717"
+    }
+  }
+}
+entity {
+  id: "144"
+  vehicle {
+    position {
+      latitude: 40.423134
+      longitude: -80.10151
+      bearing: 256.0
+      speed: 25.92832
+    }
+    timestamp: 1770602195
+    vehicle {
+      id: "6723"
+    }
+  }
+}
+entity {
+  id: "145"
+  vehicle {
+    position {
+      latitude: 40.361893
+      longitude: -79.93175
+      bearing: 115.0
+      speed: 8.04672
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6726"
+    }
+  }
+}
+entity {
+  id: "146"
+  vehicle {
+    trip {
+      trip_id: "2392010"
+      schedule_relationship: SCHEDULED
+      route_id: "56"
+    }
+    position {
+      latitude: 40.40466
+      longitude: -79.94259
+      bearing: 252.0
+      speed: 0.0
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6329"
+    }
+  }
+}
+entity {
+  id: "147"
+  vehicle {
+    trip {
+      trip_id: "6236010"
+      schedule_relationship: SCHEDULED
+      route_id: "14"
+    }
+    position {
+      latitude: 40.55626
+      longitude: -80.19689
+      bearing: 137.0
+      speed: 7.59968
+    }
+    timestamp: 1770602208
+    vehicle {
+      id: "6607"
+    }
+  }
+}
+entity {
+  id: "148"
+  vehicle {
+    position {
+      latitude: 40.4326
+      longitude: -79.7518
+      bearing: 337.0
+      speed: 13.85824
+    }
+    timestamp: 1770602184
+    vehicle {
+      id: "6728"
+    }
+  }
+}
+entity {
+  id: "149"
+  vehicle {
+    position {
+      latitude: 40.425804
+      longitude: -80.05031
+      bearing: 141.0
+      speed: 8.04672
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "1714"
+    }
+  }
+}
+entity {
+  id: "150"
+  vehicle {
+    position {
+      latitude: 40.36177
+      longitude: -79.930115
+      bearing: 39.0
+      speed: 0.0
+    }
+    timestamp: 1770602198
+    vehicle {
+      id: "6727"
+    }
+  }
+}
+entity {
+  id: "151"
+  vehicle {
+    position {
+      latitude: 40.362255
+      longitude: -79.929855
+      bearing: 41.0
+      speed: 0.0
+    }
+    timestamp: 1770602193
+    vehicle {
+      id: "6340"
+    }
+  }
+}
+entity {
+  id: "152"
+  vehicle {
+    position {
+      latitude: 40.45673
+      longitude: -79.91242
+      bearing: 86.0
+      speed: 0.0
+    }
+    timestamp: 1770602207
+    vehicle {
+      id: "6463"
+    }
+  }
+}
+entity {
+  id: "153"
+  vehicle {
+    position {
+      latitude: 40.366543
+      longitude: -80.10423
+      bearing: 55.0
+      speed: 0.0
+    }
+    timestamp: 1770602182
+    vehicle {
+      id: "6221"
+    }
+  }
+}
+entity {
+  id: "154"
+  vehicle {
+    position {
+      latitude: 40.457207
+      longitude: -79.91374
+      bearing: 116.0
+      speed: 0.0
+    }
+    timestamp: 1770602210
+    vehicle {
+      id: "6740"
+    }
+  }
+}
+entity {
+  id: "155"
+  vehicle {
+    trip {
+      trip_id: "6173010"
+      schedule_relationship: SCHEDULED
+      route_id: "91"
+    }
+    position {
+      latitude: 40.493942
+      longitude: -79.91761
+      bearing: 103.0
+      speed: 9.83488
+    }
+    timestamp: 1770602209
+    vehicle {
+      id: "6101"
+    }
+  }
+}
+entity {
+  id: "156"
+  vehicle {
+    position {
+      latitude: 40.44153
+      longitude: -80.00351
+      bearing: 254.0
+      speed: 0.0
+    }
+    timestamp: 1770602199
+    vehicle {
+      id: "6464"
+    }
+  }
+}
+entity {
+  id: "157"
+  vehicle {
+    trip {
+      trip_id: "6749010"
+      schedule_relationship: SCHEDULED
+      route_id: "51"
+    }
+    position {
+      latitude: 40.415768
+      longitude: -79.98723
+      bearing: 17.0
+      speed: 6.7056
+    }
+    timestamp: 1770602211
+    vehicle {
+      id: "6346"
+    }
+  }
+}
+entity {
+  id: "158"
+  vehicle {
+    trip {
+      trip_id: "4962010"
+      schedule_relationship: SCHEDULED
+      route_id: "71C"
+    }
+    position {
+      latitude: 40.462852
+      longitude: -79.93106
+      bearing: 25.0
+      speed: 13.85824
+    }
+    timestamp: 1770602197
+    vehicle {
+      id: "6466"
+    }
+  }
+}
+entity {
+  id: "159"
+  vehicle {
+    trip {
+      trip_id: "4394010"
+      schedule_relationship: SCHEDULED
+      route_id: "71D"
+    }
+    position {
+      latitude: 40.457054
+      longitude: -79.90852
+      bearing: 224.0
+      speed: 4.02336
+    }
+    timestamp: 1770602198
+    vehicle {
+      id: "6620"
+    }
+  }
+}
+entity {
+  id: "160"
+  vehicle {
+    position {
+      latitude: 40.366264
+      longitude: -80.10404
+      bearing: 287.0
+      speed: 0.0
+    }
+    timestamp: 1770602212
+    vehicle {
+      id: "6224"
+    }
+  }
+}
+entity {
+  id: "161"
+  vehicle {
+    trip {
+      trip_id: "10238010"
+      schedule_relationship: SCHEDULED
+      route_id: "59"
+    }
+    position {
+      latitude: 40.41215
+      longitude: -79.87597
+      bearing: 331.0
+      speed: 5.81152
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6060"
+    }
+  }
+}
+entity {
+  id: "162"
+  vehicle {
+    position {
+      latitude: 40.421043
+      longitude: -80.0058
+      bearing: 83.0
+      speed: 0.0
+    }
+    timestamp: 1770602204
+    vehicle {
+      id: "1722"
+    }
+  }
+}
+entity {
+  id: "163"
+  vehicle {
+    position {
+      latitude: 40.41089
+      longitude: -79.906944
+      bearing: 211.0
+      speed: 0.0
+    }
+    timestamp: 1770602192
+    vehicle {
+      id: "6732"
+    }
+  }
+}
+entity {
+  id: "164"
+  vehicle {
+    position {
+      latitude: 40.36175
+      longitude: -79.93118
+      bearing: 297.0
+      speed: 0.0
+    }
+    timestamp: 1770602194
+    vehicle {
+      id: "6336"
+    }
+  }
+}
+entity {
+  id: "165"
+  vehicle {
+    position {
+      latitude: 40.45717
+      longitude: -79.91374
+      bearing: 114.0
+      speed: 0.0
+    }
+    timestamp: 1770602190
+    vehicle {
+      id: "6457"
+    }
+  }
+}
+entity {
+  id: "166"
+  vehicle {
+    position {
+      latitude: 40.366474
+      longitude: -80.1044
+      bearing: 54.0
+      speed: 0.0
+    }
+    timestamp: 1770602193
+    vehicle {
+      id: "6611"
+    }
+  }
+}
+entity {
+  id: "167"
+  vehicle {
+    position {
+      latitude: 40.48325
+      longitude: -79.90802
+      bearing: 188.0
+      speed: 13.85824
+    }
+    timestamp: 1770602133
+    vehicle {
+      id: "6735"
+    }
+  }
+}
+entity {
+  id: "168"
+  vehicle {
+    position {
+      latitude: 40.366383
+      longitude: -80.10453
+      bearing: 57.0
+      speed: 0.0
+    }
+    timestamp: 1770602204
+    vehicle {
+      id: "6614"
+    }
+  }
+}
+entity {
+  id: "169"
+  vehicle {
+    trip {
+      trip_id: "10257010"
+      schedule_relationship: SCHEDULED
+      route_id: "51"
+    }
+    position {
+      latitude: 40.421745
+      longitude: -79.979355
+      bearing: 133.0
+      speed: 6.7056
+    }
+    timestamp: 1770602201
+    vehicle {
+      id: "6338"
+    }
+  }
+}
+entity {
+  id: "170"
+  vehicle {
+    position {
+      latitude: 40.36194
+      longitude: -79.929825
+      bearing: 41.0
+      speed: 0.0
+    }
+    timestamp: 1770602198
+    vehicle {
+      id: "6734"
+    }
+  }
+}
+entity {
+  id: "171"
+  vehicle {
+    position {
+      latitude: 40.50093
+      longitude: -80.022545
+      bearing: 317.0
+      speed: 0.0
+    }
+    timestamp: 1770602196
+    vehicle {
+      id: "6217"
+    }
+  }
+}
+entity {
+  id: "172"
+  vehicle {
+    position {
+      latitude: 40.45682
+      longitude: -79.91351
+      bearing: 129.0
+      speed: 0.0
+    }
+    timestamp: 1770602196
+    vehicle {
+      id: "6737"
+    }
+  }
+}
+entity {
+  id: "173"
+  vehicle {
+    trip {
+      trip_id: "13934010"
+      schedule_relationship: SCHEDULED
+      route_id: "41"
+    }
+    position {
+      latitude: 40.375057
+      longitude: -80.08741
+      bearing: 312.0
+      speed: 6.7056
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6615"
+    }
+  }
+}
+entity {
+  id: "174"
+  vehicle {
+    trip {
+      trip_id: "8289010"
+      schedule_relationship: SCHEDULED
+      route_id: "61B"
+    }
+    position {
+      latitude: 40.406902
+      longitude: -79.87477
+      bearing: 306.0
+      speed: 8.04672
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "3508"
+    }
+  }
+}
+entity {
+  id: "175"
+  vehicle {
+    trip {
+      trip_id: "7729010"
+      schedule_relationship: SCHEDULED
+      route_id: "61B"
+    }
+    position {
+      latitude: 40.409332
+      longitude: -79.8776
+      bearing: 147.0
+      speed: 7.15264
+    }
+    timestamp: 1770602086
+    vehicle {
+      id: "3507"
+    }
+  }
+}
+entity {
+  id: "176"
+  vehicle {
+    position {
+      latitude: 40.362305
+      longitude: -79.92991
+      bearing: 33.0
+      speed: 0.0
+    }
+    timestamp: 1770602183
+    vehicle {
+      id: "6618"
+    }
+  }
+}
+entity {
+  id: "177"
+  vehicle {
+    trip {
+      trip_id: "8031010"
+      schedule_relationship: SCHEDULED
+      route_id: "82"
+    }
+    position {
+      latitude: 40.44158
+      longitude: -79.98473
+      bearing: 240.0
+      speed: 4.91744
+    }
+    timestamp: 1770602200
+    vehicle {
+      id: "6738"
+    }
+  }
+}
+entity {
+  id: "178"
+  vehicle {
+    position {
+      latitude: 40.36302
+      longitude: -79.93053
+      bearing: 253.0
+      speed: 0.44704
+    }
+    timestamp: 1770602206
+    vehicle {
+      id: "6617"
+    }
+  }
+}

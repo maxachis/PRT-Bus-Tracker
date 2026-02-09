@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRT Bus Tracker</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="map"></div>
+  <div id="status-bar">Loading...</div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const map = L.map("map").setView([40.44, -79.99], 12);
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      maxZoom: 19,
+    }).addTo(map);
+
+    const statusBar = document.getElementById("status-bar");
+    let markers = [];
+
+    function createBusIcon(routeId, bearing, speed) {
+      const hasRoute = routeId != null;
+      const label = hasRoute ? routeId : "?";
+      const cls = hasRoute ? "bus-icon" : "bus-icon no-route";
+
+      // Arrow length: 0 when stopped, up to 20px at ~30 m/s (~67 mph)
+      const arrowLen = Math.min(20, (speed ?? 0) * 0.67);
+      const showArrow = arrowLen > 1;
+      const deg = bearing ?? 0;
+
+      // Arrow starts at the edge of the circle (14px from center) and extends outward
+      const edgeOffset = 14;
+      const arrowStart = 30 - edgeOffset;
+      const arrowEnd = arrowStart - arrowLen;
+      const arrow = showArrow
+        ? `<svg class="bus-arrow" width="60" height="60" style="transform: rotate(${deg}deg)">
+            <line x1="30" y1="${arrowStart}" x2="30" y2="${arrowEnd}"
+              stroke="#1a73e8" stroke-width="2.5" stroke-linecap="round"
+              marker-end="url(#ah)" />
+            <defs>
+              <marker id="ah" markerWidth="4" markerHeight="4" refX="2" refY="2" orient="auto">
+                <path d="M0,0 L4,2 L0,4 Z" fill="#1a73e8" />
+              </marker>
+            </defs>
+          </svg>`
+        : "";
+
+      return L.divIcon({
+        className: "",
+        html: `<div class="bus-marker">${arrow}<div class="${cls}">${label}</div></div>`,
+        iconSize: [60, 60],
+        iconAnchor: [30, 30],
+        popupAnchor: [0, -14],
+      });
+    }
+
+    function formatSpeed(metersPerSec) {
+      if (metersPerSec == null || metersPerSec === 0) return "Stopped";
+      const mph = (metersPerSec * 2.23694).toFixed(1);
+      return `${mph} mph`;
+    }
+
+    async function fetchVehicles() {
+      try {
+        const res = await fetch("/api/vehicles");
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const vehicles = await res.json();
+
+        // Clear old markers
+        markers.forEach((m) => map.removeLayer(m));
+        markers = [];
+
+        vehicles.forEach((v) => {
+          const icon = createBusIcon(v.routeId, v.bearing, v.speed);
+          const marker = L.marker([v.latitude, v.longitude], { icon })
+            .addTo(map)
+            .bindPopup(
+              `<div class="bus-popup">
+                <strong>Route ${v.routeId ?? "Unknown"}</strong>
+                <div class="detail">Vehicle ${v.vehicleId}</div>
+                <div class="detail">${formatSpeed(v.speed)}</div>
+              </div>`
+            );
+          markers.push(marker);
+        });
+
+        statusBar.textContent = `${vehicles.length} buses tracked`;
+      } catch (err) {
+        console.error("Fetch error:", err);
+        statusBar.textContent = "Error loading data";
+      }
+    }
+
+    // Initial fetch, then refresh every 15 seconds
+    fetchVehicles();
+    setInterval(fetchVehicles, 15000);
+  </script>
+</body>
+</html>
